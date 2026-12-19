@@ -1,6 +1,6 @@
 /* ==UserStyle==
 @name         YouTube Tweaks
-@version      1.8.0
+@version      1.9.0
 @namespace    edm115.dev
 @description  Hide useless things on YouTube and make it cleaner
 @author       EDM115
@@ -95,6 +95,12 @@
   ytd-menu-popup-renderer tp-yt-paper-listbox > yt-list-item-view-model:has(svg path[d^="M12 1C5.925 1 1 5.925 1 12s4.925"][d*="8.944A9 9 0 013.754 8.393Z"]) {
     display: none !important;
   }
+  
+  /* Ask button */
+  yt-button-view-model:has(.you-chat-entrypoint-button),
+  button-view-model.you-chat-entrypoint-button {
+    display: none !important;
+  }
 
   /* Shorts remix button */
   #remix-button,
@@ -114,7 +120,10 @@
 
   /* Hide all channels of the Subscription tab in the navbar & keep the title link */
   ytd-guide-section-renderer:has(a[href="/feed/subscriptions"]) > #items > ytd-guide-entry-renderer,
-  ytd-guide-section-renderer:has(a[href="/feed/subscriptions"]) > #items > ytd-guide-collapsible-entry-renderer {
+  ytd-guide-section-renderer:has(a[href="/feed/subscriptions"]) > #items > ytd-guide-collapsible-entry-renderer,
+  /* New new UI */
+  ytd-guide-collapsible-section-entry-renderer:has(> #header a[href="/feed/subscriptions"]) > #section-items-wrapper,
+  ytd-guide-collapsible-section-entry-renderer:has(> #header a[href="/feed/subscriptions"]) > #header > #expander-collapser-button {
     display: none !important;
   }
 
